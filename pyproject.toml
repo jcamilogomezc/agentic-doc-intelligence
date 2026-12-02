@@ -7,7 +7,9 @@ authors = [
     { name = "Juan Camilo Gómez Cano", email = "207113180+jcamilogomezc@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pydantic-settings>=2.16.3",
+]
 
 [project.scripts]
 docintel = "docintel:main"
