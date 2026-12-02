@@ -1,0 +1,17 @@
+[project]
+name = "docintel"
+version = "0.1.0"
+description = "Local agentic RAG platform for clinical and regulatory documents. Runs at $0 on a laptop GPU."
+readme = "README.md"
+authors = [
+    { name = "Juan Camilo Gómez Cano", email = "207113180+jcamilogomezc@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+docintel = "docintel:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
